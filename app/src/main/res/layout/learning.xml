@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="@dimen/define_dimen_20"
+    tools:context=".learningFragment">
+
+    <ImageView
+        android:id="@+id/dv_menu"
+        android:contentDescription="@string/ten_dv"
+        android:layout_width="@dimen/define_dimen_90"
+        android:layout_height="@dimen/define_dimen_90"
+        android:layout_marginTop="@dimen/define_dimen_8"
+        android:layout_marginStart="@dimen/define_dimen_8"
+        android:src="@drawable/dv_chimcong"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/dv_menu"
+        android:layout_marginTop="@dimen/define_dimen_8"
+        android:layout_marginStart="@dimen/define_dimen_20"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="@id/dv_menu"
+        app:layout_constraintStart_toEndOf="@id/dv_menu"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="@drawable/bg_search"
+        tools:ignore="UnknownId">
+
+        <TextView
+            android:id="@+id/dv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+           </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

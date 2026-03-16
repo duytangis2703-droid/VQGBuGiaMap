@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".know.knowFragment"
+    android:layout_marginTop="@dimen/define_dimen_10"
+    tools:ignore="MissingConstraints">
+
+
+    <Button
+        android:id="@+id/but_dv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_search"
+        android:text="@string/know_dv"
+        android:textSize="@dimen/text_size_L"
+        android:textColor="@color/black"
+        android:layout_margin="@dimen/define_dimen_10"
+        app:layout_constraintStart_toStartOf="@id/dv_item"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <Button
+        android:id="@+id/but_qd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_search"
+        android:text="@string/know_qd"
+        android:textSize="@dimen/text_size_L"
+        android:textColor="@color/black"
+        android:layout_margin="@dimen/define_dimen_10"
+        app:layout_constraintStart_toEndOf="@id/but_tv"
+        app:layout_constraintTop_toTopOf="@id/but_dv"
+        app:layout_constraintBottom_toBottomOf="@id/but_dv"
+        app:layout_constraintEnd_toEndOf="@id/dv_item"
+        />
+    <Button
+        android:id="@+id/but_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_search"
+        android:text="@string/know_tv"
+        android:textSize="@dimen/text_size_L"
+        android:textColor="@color/black"
+        android:layout_margin="@dimen/define_dimen_10"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/but_dv"
+        app:layout_constraintBottom_toBottomOf="@id/but_dv"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/dv_item"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="@dimen/define_dimen_8"
+        android:orientation="vertical"
+        tools:context=".know.knowFragment"
+        app:layout_constraintStart_toStartOf="@id/but_dv"
+        app:layout_constraintTop_toBottomOf="@+id/but_dv"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

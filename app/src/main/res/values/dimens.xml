@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name = "define_dimen_2">2dp</dimen>
+    <dimen name = "define_dimen_4">4dp</dimen>
+    <dimen name = "define_dimen_6">6dp</dimen>
+    <dimen name = "define_dimen_8">8dp</dimen>
+    <dimen name = "define_dimen_10">10dp</dimen>
+    <dimen name = "define_dimen_12">12dp</dimen>
+    <dimen name = "define_dimen_14">14dp</dimen>
+    <dimen name = "define_dimen_16">16dp</dimen>
+    <dimen name = "define_dimen_20">20dp</dimen>
+    <dimen name = "define_dimen_24">26dp</dimen>
+    <dimen name = "define_dimen_28">28dp</dimen>
+    <dimen name = "define_dimen_30">30dp</dimen>
+    <dimen name = "define_dimen_40">40dp</dimen>
+    <dimen name = "define_dimen_50">50dp</dimen>
+    <dimen name = "define_dimen_60">60dp</dimen>
+    <dimen name = "define_dimen_70">70dp</dimen>
+    <dimen name = "define_dimen_90">90dp</dimen>
+    <dimen name = "define_dimen_100">100dp</dimen>
+    <dimen name = "define_dimen_110">110dp</dimen>
+    <dimen name = "define_dimen_150">150dp</dimen>
+
+<!--Text_size-->
+    <dimen name= "text_size_XXS">6sp</dimen>
+    <dimen name= "text_size_XS">8sp</dimen>
+    <dimen name= "text_size_S">10sp</dimen>
+    <dimen name= "text_size_M">12sp</dimen>
+    <dimen name= "text_size_L">16sp</dimen>
+    <dimen name= "text_size_XL">18sp</dimen>
+    <dimen name= "text_size_XXL">26sp</dimen>
+
+
+</resources>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/define_dimen_6"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/dv_view1"
+        android:layout_width="130dp"
+        android:layout_height="145dp"
+        app:shapeAppearanceOverlay="@style/RoundedImageView1"
+        android:src="@drawable/dv_culinho"
+        android:layout_marginStart="@dimen/define_dimen_4"
+        android:layout_marginBottom="@dimen/define_dimen_6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:scaleType="centerCrop"/>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/dv_text"
+        android:layout_width="270dp"
+        android:layout_height="120dp"
+        android:background="@drawable/bg_search"
+        app:layout_constraintTop_toTopOf="@id/dv_view1"
+        app:layout_constraintBottom_toBottomOf="@id/dv_view1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/dv_view1"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:id="@+id/dv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/learning_dv_name"
+            android:layout_marginEnd="@dimen/define_dimen_6"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+             />
+
+
+        <TextView
+            android:id="@+id/dv_name_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/define_dimen_4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/dv_name"
+            app:layout_constraintTop_toTopOf="@id/dv_name" />
+
+        <TextView
+            android:id="@+id/dv_features"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/learning_dv_feature"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dv_name" />
+
+        <TextView
+            android:id="@+id/dv_feature_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/define_dimen_4"
+            app:layout_constraintTop_toBottomOf="@id/dv_name_text"
+            app:layout_constraintBottom_toTopOf="@id/dv_feeding_text"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/dv_features"
+            />
+
+        <TextView
+            android:id="@+id/dv_feeding"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/learning_dv_feeding"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dv_features" />
+
+        <TextView
+            android:id="@+id/dv_feeding_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/define_dimen_4"
+            app:layout_constraintBottom_toTopOf="@id/dv_role_text"
+            app:layout_constraintStart_toEndOf="@+id/dv_feeding"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dv_features"/>
+
+        <TextView
+            android:id="@+id/dv_role"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/learning_dv_role"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dv_feeding" />
+
+        <TextView
+            android:id="@+id/dv_role_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/define_dimen_4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/dv_role"
+            app:layout_constraintTop_toBottomOf="@id/dv_feeding" />
+
+        <TextView
+            android:id="@+id/dv_bonding"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/learning_dv_borning"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dv_role" />
+
+        <TextView
+            android:id="@+id/dv_bonding_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/define_dimen_4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/dv_bonding"
+            app:layout_constraintTop_toBottomOf="@id/dv_role" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

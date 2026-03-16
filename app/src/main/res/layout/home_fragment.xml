@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".home.homeFragment">
+
+    <ImageView
+        android:id="@+id/img_wave"
+        android:layout_width="@dimen/define_dimen_50"
+        android:layout_height="50dp"
+        android:layout_marginStart="@dimen/define_dimen_20"
+        android:layout_marginTop="@dimen/define_dimen_20"
+        android:src="@drawable/wave"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/ten_user"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/define_dimen_14"
+        android:text="@string/user"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@+id/img_wave"
+        app:layout_constraintTop_toTopOf="@+id/img_wave" />
+
+    <TextView
+        android:id="@+id/slogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/slogan"
+        app:layout_constraintStart_toStartOf="@+id/ten_user"
+        app:layout_constraintTop_toBottomOf="@+id/ten_user" />
+
+
+    <EditText
+        android:id="@+id/edt_search"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/define_dimen_50"
+        android:layout_marginStart="@dimen/define_dimen_20"
+        android:layout_marginEnd="@dimen/define_dimen_20"
+        android:layout_marginTop="@dimen/define_dimen_14"
+        android:paddingEnd="@dimen/define_dimen_2"
+        android:hint="@string/hint_searching"
+        android:inputType="text"
+        android:background="@drawable/bg_search"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_wave"
+        app:layout_constraintEnd_toEndOf= 'parent'
+        android:drawableEnd="@drawable/ic_sort"/>
+
+    <TextView
+        android:id="@+id/popular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/edt_search"
+        app:layout_constraintStart_toStartOf="@+id/edt_search"
+        android:layout_marginTop="@dimen/define_dimen_20"
+        android:text="@string/poplar"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/edt_search"
+        app:layout_constraintEnd_toEndOf="@id/edt_search"
+        android:layout_marginTop="@dimen/define_dimen_24"
+        android:text="@string/view_all"
+        android:textSize="16sp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/select"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintTop_toBottomOf="@+id/popular"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/define_dimen_20"
+        android:layout_margin="@dimen/define_dimen_10">
+
+    </androidx.recyclerview.widget.RecyclerView> <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/activity"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintTop_toBottomOf="@+id/select"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="@dimen/define_dimen_20"
+        android:layout_margin="@dimen/define_dimen_10">
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

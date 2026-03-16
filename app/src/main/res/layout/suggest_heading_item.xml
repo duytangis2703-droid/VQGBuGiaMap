@@ -1,0 +1,31 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".suggest.suggestFragment"
+    tools:ignore="MissingConstraints">
+
+    <TextView
+        android:id="@+id/list_suggest"
+        android:layout_width="300dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_search"
+        android:text="@string/sug_1"
+        android:textSize="@dimen/text_size_XL"
+        android:textStyle="bold"
+
+         />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/alb_suggest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintTop_toBottomOf="@id/list_suggest"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/define_dimen_10"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

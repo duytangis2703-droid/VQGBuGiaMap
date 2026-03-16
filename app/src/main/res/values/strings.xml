@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">VQG BÙ GIA MẬP</string>
+    <string name="location">VQG Bù Gia Mập</string>
+    <string name="user"> Hi, Mason !</string>
+    <string name="slogan"> Explore nature, our green home !</string>
+    <string name="hint_searching"> Searching </string>
+    <string name="poplar">Popular activities</string>
+    <string name="view_all">View all</string>
+    <string name="interesrts">Sở thích</string>
+    <string name="time_avaliability">Thời gian</string>
+    <string name="budget">Chi phí</string>
+    <string name="act_1">Tắm suối</string>
+    <string name="act_2">Đi bộ xuyên rừng</string>
+
+    <string name="sug_1">Treking rừng nguyên sinh tới các thác nước hùng vĩ</string>
+    <string name="sug_2">Treking và cắm trại ở Vườn quốc gia Bù Gia Mập</string>
+    <string name="sug_3">Treking và Ngắm thú</string>
+
+
+    <string name="know_dv">Động vật</string>
+    <string name="know_tv">Thực vật</string>
+    <string name="know_qd">Quy định</string>
+    <string name="know_dv_group1">Động vật Nguy cấp nhóm 1</string>
+    <string name="know_dv_group2">Động vật Nguy cấp nhóm 2</string>
+    <string name="know_dv_group3">Động vật Nguy cấp nhóm 3</string>
+
+    <string name="learning_dv_name">Tên:</string>
+    <string name="learning_dv_feature">Đặc điểm:</string>
+    <string name="learning_dv_feeding">Thức ăn:</string>
+    <string name="learning_dv_role">Vai trò:</string>
+    <string name="learning_dv_borning">Sinh sản:</string>
+
+
+
+
+
+
+
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+
+    <string name="hint_email">Nhập Email </string>
+    <string name="hint_slogan">Không lấy gì ngoài những tiếng cười</string>
+    <string name="hint_slogan1">Không để lại gì ngoài những dấu chân</string>
+    <string name="hint_password">Nhập Passwork</string>
+    <string name="secl_explore">Khám phá</string>
+    <string name="secl_suggest">Gợi ý</string>
+    <string name="secl_learning">Học hỏi</string>
+    <string name="secl_knowleadge">Kiến thức</string>
+    <string name="secl_download">Tải về</string>
+
+    <string name="enter">Đăng nhập</string>
+
+    <string name="forgot_passwork">Quên mật khẩu</string>
+    <string name="ten_dv">Tên loài</string>
+    <string name="thuoc_tinh">Thuộc tính loài</string>
+    <string name="label_sinh_san">Sinh sản:</string>
+    <string name="lable_tap_tinh">Tập tính:</string>
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+</resources>
