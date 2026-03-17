@@ -1,65 +1,67 @@
+<!-- Định nghĩa tất cả chuỗi văn bản sử dụng trong ứng dụng -->
+<!-- Tách riêng text ra file này giúp dễ dàng thay đổi ngôn ngữ sau này -->
 <resources>
-    <string name="app_name">VQG BÙ GIA MẬP</string>
-    <string name="location">VQG Bù Gia Mập</string>
-    <string name="user"> Hi, Mason !</string>
-    <string name="slogan"> Explore nature, our green home !</string>
-    <string name="hint_searching"> Searching </string>
-    <string name="poplar">Popular activities</string>
-    <string name="view_all">View all</string>
-    <string name="interesrts">Sở thích</string>
-    <string name="time_avaliability">Thời gian</string>
-    <string name="budget">Chi phí</string>
-    <string name="act_1">Tắm suối</string>
-    <string name="act_2">Đi bộ xuyên rừng</string>
+    <!-- === Thông tin chung === -->
+    <string name="app_name">VQG BÙ GIA MẬP</string>     <!-- Tên ứng dụng hiển thị trên header -->
+    <string name="location">VQG Bù Gia Mập</string>      <!-- Tên địa điểm -->
+    <string name="user"> Hi, Mason !</string>              <!-- Lời chào người dùng -->
+    <string name="slogan"> Explore nature, our green home !</string>  <!-- Slogan ứng dụng -->
 
-    <string name="sug_1">Treking rừng nguyên sinh tới các thác nước hùng vĩ</string>
-    <string name="sug_2">Treking và cắm trại ở Vườn quốc gia Bù Gia Mập</string>
-    <string name="sug_3">Treking và Ngắm thú</string>
+    <!-- === Trang Khám Phá (Home) === -->
+    <string name="hint_searching"> Searching </string>    <!-- Gợi ý trong ô tìm kiếm -->
+    <string name="poplar">Popular activities</string>     <!-- Tiêu đề: Hoạt động phổ biến -->
+    <string name="view_all">View all</string>             <!-- Nút: Xem tất cả -->
+    <string name="interesrts">Sở thích</string>           <!-- Bộ lọc: Sở thích -->
+    <string name="time_avaliability">Thời gian</string>   <!-- Bộ lọc: Thời gian -->
+    <string name="budget">Chi phí</string>                <!-- Bộ lọc: Chi phí -->
+    <string name="act_1">Tắm suối</string>                <!-- Hoạt động 1: Tắm suối -->
+    <string name="act_2">Đi bộ xuyên rừng</string>        <!-- Hoạt động 2: Đi bộ xuyên rừng -->
 
+    <!-- === Trang Gợi Ý (Suggest) === -->
+    <string name="sug_1">Treking rừng nguyên sinh tới các thác nước hùng vĩ</string>   <!-- Gợi ý 1 -->
+    <string name="sug_2">Treking và cắm trại ở Vườn quốc gia Bù Gia Mập</string>      <!-- Gợi ý 2 -->
+    <string name="sug_3">Treking và Ngắm thú</string>                                   <!-- Gợi ý 3 -->
 
-    <string name="know_dv">Động vật</string>
-    <string name="know_tv">Thực vật</string>
-    <string name="know_qd">Quy định</string>
-    <string name="know_dv_group1">Động vật Nguy cấp nhóm 1</string>
-    <string name="know_dv_group2">Động vật Nguy cấp nhóm 2</string>
-    <string name="know_dv_group3">Động vật Nguy cấp nhóm 3</string>
+    <!-- === Trang Kiến Thức (Know) === -->
+    <string name="know_dv">Động vật</string>              <!-- Tab: Động vật -->
+    <string name="know_tv">Thực vật</string>              <!-- Tab: Thực vật -->
+    <string name="know_qd">Quy định</string>              <!-- Tab: Quy định -->
+    <string name="know_dv_group1">Động vật Nguy cấp nhóm 1</string>   <!-- Nhóm bảo tồn 1 -->
+    <string name="know_dv_group2">Động vật Nguy cấp nhóm 2</string>   <!-- Nhóm bảo tồn 2 -->
+    <string name="know_dv_group3">Động vật Nguy cấp nhóm 3</string>   <!-- Nhóm bảo tồn 3 -->
 
-    <string name="learning_dv_name">Tên:</string>
-    <string name="learning_dv_feature">Đặc điểm:</string>
-    <string name="learning_dv_feeding">Thức ăn:</string>
-    <string name="learning_dv_role">Vai trò:</string>
-    <string name="learning_dv_borning">Sinh sản:</string>
+    <!-- === Trang Chi Tiết Động Vật (Learning) === -->
+    <string name="learning_dv_name">Tên:</string>         <!-- Nhãn: Tên loài -->
+    <string name="learning_dv_feature">Đặc điểm:</string> <!-- Nhãn: Đặc điểm nhận dạng -->
+    <string name="learning_dv_feeding">Thức ăn:</string>  <!-- Nhãn: Thức ăn -->
+    <string name="learning_dv_role">Vai trò:</string>     <!-- Nhãn: Vai trò trong hệ sinh thái -->
+    <string name="learning_dv_borning">Sinh sản:</string> <!-- Nhãn: Đặc điểm sinh sản -->
 
+    <!-- === Xác thực người dùng (Login) === -->
+    <string name="label_email">Email</string>             <!-- Nhãn: Email -->
+    <string name="label_password">Password</string>       <!-- Nhãn: Mật khẩu -->
+    <string name="hint_email">Nhập Email </string>        <!-- Gợi ý: Nhập email -->
+    <string name="hint_slogan">Không lấy gì ngoài những tiếng cười</string>        <!-- Slogan VQG -->
+    <string name="hint_slogan1">Không để lại gì ngoài những dấu chân</string>      <!-- Slogan VQG -->
+    <string name="hint_password">Nhập Passwork</string>   <!-- Gợi ý: Nhập mật khẩu -->
 
+    <!-- === Nhãn thanh điều hướng dưới (Bottom Navigation) === -->
+    <string name="secl_explore">Khám phá</string>         <!-- Tab: Khám phá -->
+    <string name="secl_suggest">Gợi ý</string>            <!-- Tab: Gợi ý -->
+    <string name="secl_learning">Học hỏi</string>         <!-- Tab: Học hỏi -->
+    <string name="secl_knowleadge">Kiến thức</string>     <!-- Tab: Kiến thức -->
+    <string name="secl_download">Tải về</string>          <!-- Tab: Tải về -->
 
+    <string name="enter">Đăng nhập</string>               <!-- Nút: Đăng nhập -->
+    <string name="forgot_passwork">Quên mật khẩu</string> <!-- Liên kết: Quên mật khẩu -->
 
+    <!-- === Trang chi tiết loài === -->
+    <string name="ten_dv">Tên loài</string>               <!-- Tiêu đề: Tên loài -->
+    <string name="thuoc_tinh">Thuộc tính loài</string>    <!-- Tiêu đề: Thuộc tính -->
+    <string name="label_sinh_san">Sinh sản:</string>      <!-- Nhãn: Sinh sản -->
+    <string name="lable_tap_tinh">Tập tính:</string>      <!-- Nhãn: Tập tính -->
 
-
-
-    <string name="label_email">Email</string>
-    <string name="label_password">Password</string>
-
-    <string name="hint_email">Nhập Email </string>
-    <string name="hint_slogan">Không lấy gì ngoài những tiếng cười</string>
-    <string name="hint_slogan1">Không để lại gì ngoài những dấu chân</string>
-    <string name="hint_password">Nhập Passwork</string>
-    <string name="secl_explore">Khám phá</string>
-    <string name="secl_suggest">Gợi ý</string>
-    <string name="secl_learning">Học hỏi</string>
-    <string name="secl_knowleadge">Kiến thức</string>
-    <string name="secl_download">Tải về</string>
-
-    <string name="enter">Đăng nhập</string>
-
-    <string name="forgot_passwork">Quên mật khẩu</string>
-    <string name="ten_dv">Tên loài</string>
-    <string name="thuoc_tinh">Thuộc tính loài</string>
-    <string name="label_sinh_san">Sinh sản:</string>
-    <string name="lable_tap_tinh">Tập tính:</string>
-
-
-    <!-- TODO: Remove or change this placeholder text -->
+    <!-- TODO: Xóa hoặc thay đổi text placeholder này -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
-
 
 </resources>

@@ -15,10 +15,22 @@ import com.example.vqgbugiamap.R;
 
 import java.util.List;
 
+/**
+ * Adapter CHA cho trang Kiến Thức - Hiển thị danh sách các NHÓM động vật
+ * Mỗi nhóm gồm: tiêu đề nhóm (gradient xanh) + RecyclerView con chứa các thẻ loài
+ * Tương tự suggest_Head_Adapter nhưng cho dữ liệu động vật
+ */
 public class dv_Group_Adapter extends RecyclerView.Adapter<dv_Group_Adapter.ViewHolder> {
+
+    // Danh sách các nhóm động vật
     List<dv_group> mListDvGroup;
     Context context;
 
+    /**
+     * Constructor - Nhận danh sách nhóm ĐV và context
+     * @param mListDvGroup Danh sách các nhóm động vật
+     * @param context      Context từ Activity/Fragment
+     */
     public dv_Group_Adapter(List<dv_group> mListDvGroup, Context context) {
         this.mListDvGroup = mListDvGroup;
         this.context = context;
@@ -27,70 +39,62 @@ public class dv_Group_Adapter extends RecyclerView.Adapter<dv_Group_Adapter.View
     @NonNull
     @Override
     public dv_Group_Adapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-//        View view = LayoutInflater.from(context).inflate(R.layout.know_item_dv_layout, parent,false);
+        // Inflate layout 1 nhóm ĐV từ know_item_dv_layout.xml
+        // Dùng parent.getContext() và parent để layout params được tính đúng
         View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.know_item_dv_layout, parent, false);
         return new dv_Group_Adapter.ViewHolder(view);
-
     }
 
-//    @Override
-//    public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
-//        if (holder.rcv_inform != null) {
-//            holder.tv_dv.setText(String.valueOf(mListDvGroup.get(position).dv_Group));
-//        }
-//        dv_information_Adapter dv_InformAdapter;
-//        dv_InformAdapter = new dv_information_Adapter(mListDvGroup.get(position).mListDvInf, context);
-//        holder.rcv_inform.setLayoutManager(new LinearLayoutManager(context, LinearLayoutManager.VERTICAL,false));
-//        holder.rcv_inform.setAdapter(dv_InformAdapter);
-@Override
-public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
-    // 1. Kiểm tra xem ViewHolder có giữ View không
-    if (holder.rcv_inform == null) {
-        Log.e("CRITICAL_ERROR", "KHÔNG TÌM THẤY RecyclerView dv_information trong layout tại vị trí: " + position);
-        return; // Thoát ra luôn để không bị crash
+    @Override
+    public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
+        // 1. Kiểm tra RecyclerView con có tồn tại không
+        if (holder.rcv_inform == null) {
+            Log.e("CRITICAL_ERROR", "Không tìm thấy RecyclerView tại vị trí: " + position);
+            return; // Thoát để tránh crash
+        }
+
+        // 2. Lấy dữ liệu nhóm ĐV tại vị trí hiện tại
+        dv_group currentItem = mListDvGroup.get(position);
+        if (currentItem == null) return;
+
+        // 3. Gán tiêu đề nhóm (ví dụ: "Quý hiếm nhóm 1")
+        if (holder.tv_dv != null) {
+            holder.tv_dv.setText(String.valueOf(currentItem.dv_Group));
+        }
+
+        // 4. Thiết lập RecyclerView con chứa danh sách loài trong nhóm
+        if (currentItem.mListDvInf != null) {
+            // Tạo Adapter con cho danh sách loài ĐV
+            dv_information_Adapter adapter = new dv_information_Adapter(currentItem.mListDvInf, context);
+
+            // Layout dọc cho danh sách loài
+            LinearLayoutManager layoutManager = new LinearLayoutManager(
+                    holder.itemView.getContext(), RecyclerView.VERTICAL, false);
+
+            adapter.notifyDataSetChanged();
+            holder.rcv_inform.setLayoutManager(layoutManager);
+            holder.rcv_inform.setAdapter(adapter);
+        } else {
+            Log.e("DATA_ERROR", "Danh sách loài bị null ở nhóm " + position);
+        }
     }
-
-    // 2. Lấy dữ liệu an toàn
-    dv_group currentItem = mListDvGroup.get(position);
-    if (currentItem == null) return;
-
-    // 3. Set text
-    if (holder.tv_dv != null) {
-        holder.tv_dv.setText(String.valueOf(currentItem.dv_Group));
-    }
-
-    // 4. Khởi tạo Adapter con (Kiểm tra list con có null không)
-    if (currentItem.mListDvInf != null) {
-        dv_information_Adapter adapter = new dv_information_Adapter(currentItem.mListDvInf, context);
-
-        // Dùng context từ view thay vì biến context truyền vào (an toàn hơn)
-        LinearLayoutManager layoutManager = new LinearLayoutManager(holder.itemView.getContext(), RecyclerView.VERTICAL, false);
-
-        adapter.notifyDataSetChanged();
-        holder.rcv_inform.setLayoutManager(layoutManager);
-        holder.rcv_inform.setAdapter(adapter);
-    } else {
-        Log.e("DATA_ERROR", "List mListDvInf bị null ở vị trí " + position);
-    }
-}
-
 
     @Override
     public int getItemCount() {
         return mListDvGroup.size();
     }
 
+    /**
+     * ViewHolder - Giữ tham chiếu đến các view trong 1 nhóm ĐV
+     */
     public class ViewHolder extends RecyclerView.ViewHolder {
-       RecyclerView rcv_inform;
-       TextView tv_dv;
+        RecyclerView rcv_inform;  // RecyclerView con chứa danh sách loài
+        TextView tv_dv;           // Tiêu đề nhóm ĐV
 
         public ViewHolder(@NonNull View itemView) {
             super(itemView);
-
-            tv_dv= (TextView) itemView.findViewById(R.id.dv_group1);
-            rcv_inform= (RecyclerView) itemView.findViewById(R.id.child_dvGroup);
-
+            tv_dv = (TextView) itemView.findViewById(R.id.dv_group1);         // Tiêu đề nhóm
+            rcv_inform = (RecyclerView) itemView.findViewById(R.id.child_dvGroup); // Danh sách loài
         }
     }
 }
-

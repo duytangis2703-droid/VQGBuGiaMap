@@ -1,15 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-
+<!-- Nền overlay hoạt động - Hình chữ nhật nửa trong suốt, bo tròn góc
+     Dùng cho: Overlay tên hoạt động + địa điểm phía dưới ảnh (trang Khám Phá)
+     Màu: Đen 60% trong suốt (#99000000) để text trắng nổi bật trên ảnh -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-
-    <solid android:color="#B3000000"/>
-    <stroke
-        android:color="#000000"
-        />
-
-    <corners android:radius="25dp" />
-
-
+    <!-- Nền đen nửa trong suốt (alpha = 99/FF ≈ 60%) -->
+    <solid android:color="#99000000" />
+    <!-- Bo tròn 4 góc -->
+    <corners android:radius="@dimen/define_dimen_10"/>
 </shape>
-

@@ -1,34 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Định nghĩa các kích thước (dimension) dùng chung trong toàn bộ ứng dụng -->
+<!-- dp = density-independent pixels (kích thước vật lý, dùng cho margin/padding/width/height) -->
+<!-- sp = scale-independent pixels (dùng cho cỡ chữ, tự co giãn theo cài đặt hệ thống) -->
 <resources>
-    <dimen name = "define_dimen_2">2dp</dimen>
-    <dimen name = "define_dimen_4">4dp</dimen>
-    <dimen name = "define_dimen_6">6dp</dimen>
-    <dimen name = "define_dimen_8">8dp</dimen>
-    <dimen name = "define_dimen_10">10dp</dimen>
-    <dimen name = "define_dimen_12">12dp</dimen>
-    <dimen name = "define_dimen_14">14dp</dimen>
-    <dimen name = "define_dimen_16">16dp</dimen>
-    <dimen name = "define_dimen_20">20dp</dimen>
-    <dimen name = "define_dimen_24">26dp</dimen>
-    <dimen name = "define_dimen_28">28dp</dimen>
-    <dimen name = "define_dimen_30">30dp</dimen>
-    <dimen name = "define_dimen_40">40dp</dimen>
-    <dimen name = "define_dimen_50">50dp</dimen>
-    <dimen name = "define_dimen_60">60dp</dimen>
-    <dimen name = "define_dimen_70">70dp</dimen>
-    <dimen name = "define_dimen_90">90dp</dimen>
-    <dimen name = "define_dimen_100">100dp</dimen>
-    <dimen name = "define_dimen_110">110dp</dimen>
-    <dimen name = "define_dimen_150">150dp</dimen>
+    <!-- === Kích thước khoảng cách/padding/margin (đơn vị dp) === -->
+    <dimen name = "define_dimen_2">2dp</dimen>      <!-- Cực nhỏ - dùng cho padding nhỏ -->
+    <dimen name = "define_dimen_4">4dp</dimen>      <!-- Rất nhỏ -->
+    <dimen name = "define_dimen_6">6dp</dimen>      <!-- Nhỏ -->
+    <dimen name = "define_dimen_8">8dp</dimen>      <!-- Nhỏ - khoảng cách giữa các phần tử nhỏ -->
+    <dimen name = "define_dimen_10">10dp</dimen>    <!-- Trung bình nhỏ - margin các mục trong list -->
+    <dimen name = "define_dimen_12">12dp</dimen>    <!-- Trung bình -->
+    <dimen name = "define_dimen_14">14dp</dimen>    <!-- Trung bình -->
+    <dimen name = "define_dimen_16">16dp</dimen>    <!-- Trung bình lớn - padding thường dùng -->
+    <dimen name = "define_dimen_20">20dp</dimen>    <!-- Lớn - khoảng cách giữa các section -->
+    <dimen name = "define_dimen_24">26dp</dimen>    <!-- Lớn hơn (lưu ý: giá trị thực là 26dp) -->
+    <dimen name = "define_dimen_28">28dp</dimen>    <!-- Rất lớn -->
+    <dimen name = "define_dimen_30">30dp</dimen>    <!-- Rất lớn - padding ngang của header -->
+    <dimen name = "define_dimen_40">40dp</dimen>    <!-- Cỡ icon bottom navigation -->
+    <dimen name = "define_dimen_50">50dp</dimen>    <!-- Cỡ icon nhỏ/search bar height -->
+    <dimen name = "define_dimen_60">60dp</dimen>    <!-- Cỡ avatar người dùng -->
+    <dimen name = "define_dimen_70">70dp</dimen>    <!-- Cỡ trung bình -->
+    <dimen name = "define_dimen_90">90dp</dimen>    <!-- Cỡ lớn -->
+    <dimen name = "define_dimen_100">100dp</dimen>  <!-- Cỡ card nhỏ -->
+    <dimen name = "define_dimen_110">110dp</dimen>  <!-- Cỡ card trung bình -->
+    <dimen name = "define_dimen_150">150dp</dimen>  <!-- Cỡ card ảnh gợi ý -->
 
-<!--Text_size-->
-    <dimen name= "text_size_XXS">6sp</dimen>
-    <dimen name= "text_size_XS">8sp</dimen>
-    <dimen name= "text_size_S">10sp</dimen>
-    <dimen name= "text_size_M">12sp</dimen>
-    <dimen name= "text_size_L">16sp</dimen>
-    <dimen name= "text_size_XL">18sp</dimen>
-    <dimen name= "text_size_XXL">26sp</dimen>
-
+    <!-- === Kích thước chữ (đơn vị sp - tự co giãn theo cài đặt cỡ chữ hệ thống) === -->
+    <dimen name= "text_size_XXS">6sp</dimen>   <!-- Cực nhỏ - caption rất nhỏ -->
+    <dimen name= "text_size_XS">8sp</dimen>    <!-- Rất nhỏ -->
+    <dimen name= "text_size_S">10sp</dimen>    <!-- Nhỏ - caption/chú thích -->
+    <dimen name= "text_size_M">12sp</dimen>    <!-- Trung bình - body text -->
+    <dimen name= "text_size_L">16sp</dimen>    <!-- Lớn - tiêu đề phụ -->
+    <dimen name= "text_size_XL">18sp</dimen>   <!-- Rất lớn - tiêu đề mục -->
+    <dimen name= "text_size_XXL">26sp</dimen>  <!-- Cực lớn - tiêu đề chính (header) -->
 
 </resources>

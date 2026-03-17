@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.recyclerview.widget.RecyclerView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/mainSuggest"
+<!-- Trang Gợi Ý - Layout gốc chứa RecyclerView chính
+     RecyclerView hiển thị danh sách dọc các section gợi ý
+     Nền kem nhẹ (soft_bg) để tách biệt với nền trắng mặc định -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:tools="http://schemas.android.com/tools"
-    tools:context=".suggest.suggestFragment"
-    android:layout_margin="10dp"/>
+    android:background="@color/soft_bg"
+    tools:context=".suggest.suggestFragment">
 
+    <!-- RecyclerView chính - cuộn dọc, chứa các section gợi ý -->
+    <!-- Mỗi section = tiêu đề (gradient xanh) + ảnh album (ngang) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mainSuggest"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="12dp"
+        android:clipToPadding="false" />
 
-
-
+</FrameLayout>

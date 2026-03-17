@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nền Bottom Navigation - Gồm 2 lớp:
+     1. Đường kẻ mỏng xám (#E0E0E0) phía trên tạo viền phân cách
+     2. Nền trắng phía dưới cho thanh điều hướng -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lớp 1: Đường kẻ xám mỏng (bóng nhẹ) phía trên cùng -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#E0E0E0"/>
+        </shape>
+    </item>
+    <!-- Lớp 2: Nền trắng chính (đẩy xuống 1dp để lộ đường kẻ xám) -->
+    <item android:top="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white"/>
+        </shape>
+    </item>
+</layer-list>

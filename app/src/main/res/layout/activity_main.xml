@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Layout chính của ứng dụng - Chứa 3 phần:
+     1. Header (cố định phía trên): Logo + Avatar
+     2. Frame Layout (giữa): Chứa Fragment được chọn từ Bottom Nav
+     3. Bottom Navigation (cố định phía dưới): 5 tab điều hướng -->
 
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -7,6 +11,7 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity" >
 
+    <!-- HEADER: Include layout header (logo + avatar) - cố định trên cùng -->
     <include
         android:id="@+id/header"
         layout="@layout/layout_header_nav"
@@ -18,7 +23,8 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-
+    <!-- FRAME LAYOUT: Vùng hiển thị Fragment (Khám phá, Gợi ý, Kiến thức,...) -->
+    <!-- Chiếm toàn bộ không gian giữa Header và Bottom Nav -->
     <FrameLayout
         android:id="@+id/frame_layout"
         android:layout_width="0dp"
@@ -28,25 +34,25 @@
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/header">
-
     </FrameLayout>
 
+    <!-- BOTTOM NAVIGATION: Thanh điều hướng 5 tab phía dưới cùng -->
+    <!-- Các tab: Khám phá | Gợi ý | Kiến thức | Học hỏi | Tải về -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
        android:id="@+id/bottomNavigationView"
        android:layout_width="match_parent"
        android:layout_height="wrap_content"
+       android:background="@drawable/bg_bottom_nav"
+       android:elevation="8dp"
        app:layout_constraintBottom_toBottomOf="parent"
        app:layout_constraintTop_toBottomOf="@id/frame_layout"
        app:layout_constraintEnd_toEndOf="parent"
        app:layout_constraintStart_toStartOf="parent"
        app:menu="@menu/menu_bottom"
        app:itemIconSize="@dimen/define_dimen_40"
+       app:itemIconTint="@color/custum_color_buttom_navigation"
+       app:itemTextColor="@color/custum_color_buttom_navigation"
+       app:labelVisibilityMode="labeled"
       />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
-
-
-
-
-
-

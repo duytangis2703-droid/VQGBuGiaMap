@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gradient nền Header - Dùng cho: Thanh tiêu đề cố định phía trên app
+     Gradient: Xanh đậm (#1B5E20) → Xanh rừng (#388E3C) | Hướng: trái→phải (0°)
+     Tạo cảm giác rừng xanh, phù hợp chủ đề VQG Bù Gia Mập -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Gradient xanh: đậm bên trái, sáng dần bên phải -->
+    <gradient
+        android:startColor="#1B5E20"
+        android:endColor="#388E3C"
+        android:angle="0" />
+</shape>

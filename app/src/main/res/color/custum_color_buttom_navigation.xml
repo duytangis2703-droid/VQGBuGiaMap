@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Color State List cho Bottom Navigation
+     Quy định màu icon và text khi tab được chọn/không chọn
+     - Đang chọn (checked=true): Xanh rừng (forest_green) → nổi bật
+     - Không chọn (mặc định): Xám (#9E9E9E) → mờ nhạt -->
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
-
-    <item android:color="@color/white"
-        android:state_checked="false"/>
-    <item android:color="@color/dark_green"
-        android:state_checked="true"/>
-
-
-
+    <!-- Trạng thái ĐANG CHỌN: màu xanh rừng (nổi bật) -->
+    <item android:state_checked="true"
+        android:color="@color/forest_green"/>
+    <!-- Trạng thái MẶC ĐỊNH (không chọn): màu xám (mờ nhạt) -->
+    <item android:color="#9E9E9E"/>
 </selector>

@@ -9,34 +9,29 @@ import android.view.View;
 import android.view.ViewGroup;
 
 /**
- * A simple {@link Fragment} subclass.
- * Use the {@link learningFragment#newInstance} factory method to
- * create an instance of this fragment.
+ * Fragment trang Học Hỏi - Hiển thị thông tin học hỏi về VQG
+ * Hiện tại trang này đang ở trạng thái cơ bản (placeholder)
+ * TODO: Bổ sung nội dung học hỏi về hệ sinh thái, bảo tồn, lịch sử VQG
  */
 public class learningFragment extends Fragment {
 
-    // TODO: Rename parameter arguments, choose names that match
-    // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
+    // Tham số truyền vào Fragment (hiện chưa sử dụng)
     private static final String ARG_PARAM1 = "param1";
     private static final String ARG_PARAM2 = "param2";
 
-    // TODO: Rename and change types of parameters
     private String mParam1;
     private String mParam2;
 
+    // Constructor rỗng bắt buộc cho Fragment
     public learningFragment() {
-        // Required empty public constructor
     }
 
     /**
-     * Use this factory method to create a new instance of
-     * this fragment using the provided parameters.
-     *
-     * @param param1 Parameter 1.
-     * @param param2 Parameter 2.
-     * @return A new instance of fragment menuFragment.
+     * Factory method - Tạo instance mới của Fragment với tham số
+     * @param param1 Tham số 1 (chưa sử dụng)
+     * @param param2 Tham số 2 (chưa sử dụng)
+     * @return Instance mới của learningFragment
      */
-    // TODO: Rename and change types and number of parameters
     public static learningFragment newInstance(String param1, String param2) {
         learningFragment fragment = new learningFragment();
         Bundle args = new Bundle();
@@ -49,6 +44,7 @@ public class learningFragment extends Fragment {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        // Lấy tham số từ Bundle nếu có
         if (getArguments() != null) {
             mParam1 = getArguments().getString(ARG_PARAM1);
             mParam2 = getArguments().getString(ARG_PARAM2);
@@ -58,7 +54,7 @@ public class learningFragment extends Fragment {
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
+        // Inflate layout trang học hỏi
         return inflater.inflate(R.layout.learning, container, false);
     }
 }

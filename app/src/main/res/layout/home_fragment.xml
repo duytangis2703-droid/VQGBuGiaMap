@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Trang Khám Phá (Home) - Trang chính khi mở app
+     Gồm: Lời chào + Slogan + Ô tìm kiếm + Thanh lọc ngang + Danh sách hoạt động -->
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -7,6 +9,7 @@
     android:layout_height="match_parent"
     tools:context=".home.homeFragment">
 
+    <!-- Icon vẫy tay bên trái -->
     <ImageView
         android:id="@+id/img_wave"
         android:layout_width="@dimen/define_dimen_50"
@@ -17,6 +20,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- Lời chào người dùng: "Hi, Mason !" -->
     <TextView
         android:id="@+id/ten_user"
         android:layout_width="wrap_content"
@@ -29,6 +33,7 @@
         app:layout_constraintStart_toEndOf="@+id/img_wave"
         app:layout_constraintTop_toTopOf="@+id/img_wave" />
 
+    <!-- Slogan: "Explore nature, our green home !" -->
     <TextView
         android:id="@+id/slogan"
         android:layout_width="wrap_content"
@@ -37,7 +42,7 @@
         app:layout_constraintStart_toStartOf="@+id/ten_user"
         app:layout_constraintTop_toBottomOf="@+id/ten_user" />
 
-
+    <!-- Ô tìm kiếm - bo tròn, có icon sort bên phải -->
     <EditText
         android:id="@+id/edt_search"
         android:layout_width="0dp"
@@ -51,9 +56,10 @@
         android:background="@drawable/bg_search"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/img_wave"
-        app:layout_constraintEnd_toEndOf= 'parent'
+        app:layout_constraintEnd_toEndOf="parent"
         android:drawableEnd="@drawable/ic_sort"/>
 
+    <!-- Tiêu đề: "Popular activities" -->
     <TextView
         android:id="@+id/popular"
         android:layout_width="wrap_content"
@@ -65,6 +71,7 @@
         android:textStyle="bold"
         android:textSize="20sp"/>
 
+    <!-- Nút "View all" - xem tất cả hoạt động -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -74,6 +81,7 @@
         android:text="@string/view_all"
         android:textSize="16sp"/>
 
+    <!-- THANH LỌC (Sort) - RecyclerView ngang: Sở thích | Chi phí | Thời gian -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/select"
         android:layout_width="0dp"
@@ -84,8 +92,10 @@
         app:layout_constraintStart_toStartOf="parent"
         android:layout_marginTop="@dimen/define_dimen_20"
         android:layout_margin="@dimen/define_dimen_10">
+    </androidx.recyclerview.widget.RecyclerView>
 
-    </androidx.recyclerview.widget.RecyclerView> <androidx.recyclerview.widget.RecyclerView
+    <!-- DANH SÁCH HOẠT ĐỘNG (Hobby) - RecyclerView ngang: Card ảnh lớn -->
+    <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/activity"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -97,8 +107,6 @@
         app:layout_constraintBottom_toBottomOf="parent"
         android:layout_marginTop="@dimen/define_dimen_20"
         android:layout_margin="@dimen/define_dimen_10">
-
     </androidx.recyclerview.widget.RecyclerView>
-
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,33 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Layout cho 1 ẢNH ALBUM trong hàng ảnh ngang (trang Gợi Ý)
+     CardView có shadow 6dp, bo tròn 16dp, margin phải 8dp giữa các ảnh
+     Được sử dụng bởi suggest_alb_Adapter -->
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    >
+    android:layout_marginEnd="8dp">
 
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="vertical">
+    <!-- CardView bao bọc ảnh - tạo shadow và bo góc -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        android:id="@+id/card_alb_suggest">
 
-        <androidx.cardview.widget.CardView
-            android:layout_width="@dimen/define_dimen_150"
-            android:layout_height="@dimen/define_dimen_150"
-            app:cardCornerRadius="@dimen/define_dimen_10"
-            android:layout_marginLeft="1dp"
-            android:layout_marginRight="1dp"
-            android:id="@+id/card_alb_suggest">
-            <com.google.android.material.imageview.ShapeableImageView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                app:shapeAppearanceOverlay="@style/RoundedImageView1"
-                android:src="@drawable/dv_dieuhoa"
-                android:scaleType="centerCrop"
-                android:id="@+id/iv_alb_suggest"
-                />
-        </androidx.cardview.widget.CardView>
+        <!-- Ảnh minh họa - ShapeableImageView hỗ trợ bo góc tùy chỉnh -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:shapeAppearanceOverlay="@style/RoundedImageView1"
+            android:src="@drawable/dv_dieuhoa"
+            android:scaleType="centerCrop"
+            android:id="@+id/iv_alb_suggest" />
 
-
-    </LinearLayout>
+    </androidx.cardview.widget.CardView>
 
 </RelativeLayout>

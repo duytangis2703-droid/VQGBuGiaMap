@@ -1,33 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Menu Bottom Navigation - Định nghĩa 5 tab điều hướng chính
+     Mỗi tab gồm: icon + title | Thứ tự: Khám phá → Gợi ý → Kiến thức → Học hỏi → Tải về -->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- Tab 1: Khám phá - Trang chính hiển thị hoạt động phổ biến -->
     <item
-
-        android:icon="@drawable/ic_suggest"
+        android:icon="@drawable/ic_home"
         android:id="@+id/explore"
-        android:title="@string/secl_explore"/>
+        android:title="@string/secl_homepage"/>
 
+    <!-- Tab 2: Gợi ý - Trang gợi ý lịch trình tham quan -->
     <item
-
-        android:icon="@drawable/ic_learning"
+        android:icon="@drawable/ic_suggest"
         android:id="@+id/home"
         android:title="@string/secl_suggest"/>
 
+    <!-- Tab 3: Kiến thức - Trang tra cứu động vật, thực vật, quy định -->
     <item
         android:icon="@drawable/ic_knowleadge"
         android:id="@+id/learning"
         android:title="@string/secl_knowleadge"/>
 
+    <!-- Tab 4: Học hỏi - Trang học hỏi thêm về VQG -->
     <item
         android:icon="@drawable/ic_biettruoc"
         android:id="@+id/know"
         android:title="@string/secl_learning" />
 
+    <!-- Tab 5: Tải về - Trang tải nội dung offline -->
     <item
-
         android:icon="@drawable/ic_download"
         android:id="@+id/download"
-        android:title="@string/secl_download"/>
-
+        android:title="@string/secl_download" />
 
 </menu>

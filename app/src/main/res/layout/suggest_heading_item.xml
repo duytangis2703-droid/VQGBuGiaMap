@@ -1,31 +1,48 @@
+<!-- Layout cho 1 SECTION GỢI Ý
+     Gồm: Label tiêu đề (gradient xanh, text trắng) + Hàng ảnh album (ngang)
+     Được sử dụng bởi suggest_Head_Adapter trong RecyclerView chính -->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     xmlns:tools="http://schemas.android.com/tools"
     tools:context=".suggest.suggestFragment"
-    tools:ignore="MissingConstraints">
+    android:layout_marginBottom="16dp">
 
+    <!-- Tiêu đề section: gradient xanh, text trắng, icon play -->
+    <!-- Ví dụ: "Treking suối Đắk-Ka và Cây Cô đơn" -->
     <TextView
         android:id="@+id/list_suggest"
-        android:layout_width="300dp"
-        android:layout_height="60dp"
-        android:background="@drawable/bg_search"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_suggest_label"
         android:text="@string/sug_1"
-        android:textSize="@dimen/text_size_XL"
+        android:textSize="@dimen/text_size_L"
         android:textStyle="bold"
+        android:textColor="@color/text_on_green"
+        android:drawableEnd="@android:drawable/ic_media_play"
+        android:drawableTint="@color/white"
+        android:elevation="4dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
-         />
-
+    <!-- RecyclerView con: Hàng ảnh album cuộn ngang -->
+    <!-- Chứa các ảnh minh họa cho lịch trình gợi ý -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/alb_suggest"
-        android:layout_width="wrap_content"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
+        android:clipToPadding="false"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
         app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
         app:layout_constraintTop_toBottomOf="@id/list_suggest"
         app:layout_constraintStart_toStartOf="parent"
-        android:layout_marginTop="@dimen/define_dimen_10"
-        />
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

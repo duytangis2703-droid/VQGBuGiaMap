@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Định nghĩa theme và style cho ứng dụng -->
 <resources xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Style bo tròn góc cho ImageView - dùng trong các thẻ ảnh -->
     <style name="RoundedImageView1" parent="ShapeAppearance.Material3.SmallComponent">
-        <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">15dp</item>
+        <item name="cornerFamily">rounded</item>   <!-- Kiểu bo: tròn -->
+        <item name="cornerSize">16dp</item>         <!-- Bán kính bo góc: 16dp -->
     </style>
 
+    <!-- Theme chính của ứng dụng - Không có ActionBar (thanh tiêu đề mặc định) -->
     <style name="Theme.VQGBuGiaMap" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/white</item>
+        <item name="colorPrimary">@color/forest_green</item>              <!-- Màu chủ đạo: xanh rừng -->
+        <item name="colorPrimaryDark">@color/forest_green_dark</item>     <!-- Màu chủ đạo đậm -->
+        <item name="android:statusBarColor">@color/forest_green_dark</item>  <!-- Màu thanh trạng thái (phía trên cùng): xanh đậm -->
+        <item name="android:navigationBarColor">@color/white</item>          <!-- Màu thanh điều hướng (phía dưới cùng): trắng -->
     </style>
 </resources>

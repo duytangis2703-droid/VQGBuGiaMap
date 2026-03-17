@@ -1,11 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Định nghĩa bảng màu sử dụng trong toàn bộ ứng dụng -->
 <resources>
-    <color name="black">#000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="green">#054909</color>
-    <color name="dark_green">#034E43</color>
-    <color name="banana_green">#8BC34A</color>
-    <color name="red">#EB1D1D</color>
-    <color name="blue">#032FF8</color>
+    <!-- Màu cơ bản -->
+    <color name="black">#000000</color>          <!-- Màu đen -->
+    <color name="white">#FFFFFFFF</color>         <!-- Màu trắng -->
+    <color name="green">#054909</color>           <!-- Màu xanh lá đậm -->
+    <color name="dark_green">#034E43</color>      <!-- Màu xanh rêu đậm -->
+    <color name="banana_green">#8BC34A</color>    <!-- Màu xanh chuối -->
+    <color name="red">#EB1D1D</color>             <!-- Màu đỏ -->
+    <color name="blue">#032FF8</color>            <!-- Màu xanh dương -->
 
+    <!-- Bảng màu thiên nhiên mới - Lấy cảm hứng từ rừng Bù Gia Mập -->
+    <color name="forest_green">#2E7D32</color>        <!-- Xanh rừng - màu chủ đạo của app -->
+    <color name="forest_green_light">#4CAF50</color>  <!-- Xanh rừng nhạt - dùng cho accent/highlight -->
+    <color name="forest_green_dark">#1B5E20</color>   <!-- Xanh rừng đậm - dùng cho header và status bar -->
+    <color name="warm_amber">#FF8F00</color>          <!-- Màu hổ phách ấm - dùng cho điểm nhấn -->
+    <color name="soft_bg">#F5F5F0</color>             <!-- Màu nền kem nhẹ - nền trang gợi ý -->
+    <color name="card_shadow">#1A000000</color>       <!-- Màu bóng đổ nhẹ (10% opacity) -->
+    <color name="text_secondary">#757575</color>      <!-- Màu text phụ - icon chưa chọn -->
+    <color name="text_on_green">#FFFFFF</color>       <!-- Màu text trên nền xanh -->
 </resources>

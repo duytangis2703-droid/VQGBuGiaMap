@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Layout cho 1 NÚT LỌC (Sort) trong thanh lọc ngang (trang Khám Phá)
+     Viền bo tròn (bg_search), chứa: Text tiêu chí + Icon mũi tên
+     Ví dụ: "Sở thích ▼"
+     Được sử dụng bởi sort_Adapter -->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/sort"
     xmlns:tools="http://schemas.android.com/tools"
@@ -9,6 +13,7 @@
     android:layout_margin="@dimen/define_dimen_8"
     tools:ignore="MissingConstraints">
 
+    <!-- Text tiêu chí lọc (ví dụ: "Sở thích") -->
     <TextView
         android:id="@+id/view_sort"
         android:layout_width="wrap_content"
@@ -19,6 +24,7 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"/>
 
+    <!-- Icon mũi tên (dropdown) bên phải text -->
     <ImageView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
