@@ -7,7 +7,7 @@
     <item
         android:icon="@drawable/ic_home"
         android:id="@+id/explore"
-        android:title="@string/secl_homepage"/>
+        android:title="@string/secl_explore"/>
 
     <!-- Tab 2: Gợi ý - Trang gợi ý lịch trình tham quan -->
     <item
