@@ -1,134 +1,141 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Trang Khám Phá (Home) - Trang chính khi mở app
-     Gồm: Lời chào + Slogan + Ô tìm kiếm + Thanh lọc ngang + Danh sách hoạt động -->
-<androidx.constraintlayout.widget.ConstraintLayout
+<androidx.core.widget.NestedScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    tools:context=".home.homeFragment">
+    android:fillViewport="true"
+    android:background="@color/white">
 
-    <!-- Icon vẫy tay bên trái -->
-    <ImageView
-        android:id="@+id/img_wave"
-        android:layout_width="@dimen/define_dimen_50"
-        android:layout_height="50dp"
-        android:layout_marginStart="@dimen/define_dimen_20"
-        android:layout_marginTop="@dimen/define_dimen_20"
-        android:src="@drawable/wave"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <!-- Lời chào người dùng: "Hi, Mason !" -->
-    <TextView
-        android:id="@+id/ten_user"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="@dimen/define_dimen_14"
-        android:text="@string/user"
-        android:textColor="@color/black"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toEndOf="@+id/img_wave"
-        app:layout_constraintTop_toTopOf="@+id/img_wave" />
-
-    <!-- Slogan: "Explore nature, our green home !" -->
-    <TextView
-        android:id="@+id/slogan"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/slogan"
-        app:layout_constraintStart_toStartOf="@+id/ten_user"
-        app:layout_constraintTop_toBottomOf="@+id/ten_user" />
-
-    <!-- Ô tìm kiếm - bo tròn, có icon sort bên phải -->
     <androidx.constraintlayout.widget.ConstraintLayout
-        android:id="@+id/edt_search"
-        android:layout_width="0dp"
-        android:layout_height="@dimen/define_dimen_50"
-        android:layout_marginStart="@dimen/define_dimen_20"
-        android:layout_marginEnd="@dimen/define_dimen_20"
-        android:layout_marginTop="@dimen/define_dimen_14"
-        android:background="@drawable/bg_search"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/img_wave"
-        app:layout_constraintEnd_toEndOf="parent">
-
-        <EditText
-            android:id="@+id/edt_search1"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:hint="@string/hint_searching"
-            android:background="@android:color/transparent"
-            android:paddingStart="10dp"
-            android:inputType="text"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintEnd_toStartOf="@+id/btn_filter"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintBottom_toBottomOf="parent"/>
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="20dp">
 
         <ImageView
-            android:id="@+id/btn_filter"
+            android:id="@+id/img_wave"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/wave"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/ten_user"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="20dp"
+            android:text="@string/user"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/img_wave"
+            app:layout_constraintTop_toTopOf="@+id/img_wave" />
+
+        <TextView
+            android:id="@+id/slogan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/slogan"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="@+id/ten_user"
+            app:layout_constraintStart_toStartOf="@+id/ten_user"
+            app:layout_constraintTop_toBottomOf="@+id/ten_user" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/edt_search"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_search"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/img_wave">
+
+            <EditText
+                android:id="@+id/edt_search1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:hint="@string/hint_searching"
+                android:inputType="text"
+                android:paddingStart="16dp"
+                android:paddingEnd="10dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/btn_filter"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btn_filter"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/filter_alt_24px"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/popular"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:src="@drawable/filter_alt_24px"
+            android:layout_marginTop="24dp"
+            android:text="@string/poplar"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edt_search"
+            app:layout_constraintTop_toBottomOf="@id/edt_search" />
+
+        <TextView
+            android:id="@+id/tv_view_all"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/view_all"
+            android:textSize="16sp"
+            android:textColor="#4CAF50"
+            app:layout_constraintBottom_toBottomOf="@+id/popular"
+            app:layout_constraintEnd_toEndOf="@+id/edt_search"
+            app:layout_constraintTop_toTopOf="@+id/popular" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/select"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:clipToPadding="false"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintBottom_toBottomOf="parent"
-            />
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/popular"
+            tools:listitem="@layout/item_filter" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/activity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:clipToPadding="false"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/select"
+            tools:listitem="@layout/item_activity" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
-
-    <!-- Tiêu đề: "Popular activities" -->
-    <TextView
-        android:id="@+id/popular"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/edt_search"
-        app:layout_constraintStart_toStartOf="@+id/edt_search"
-        android:layout_marginTop="@dimen/define_dimen_20"
-        android:text="@string/poplar"
-        android:textStyle="bold"
-        android:textSize="20sp"/>
-
-    <!-- Nút "View all" - xem tất cả hoạt động -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/edt_search"
-        app:layout_constraintEnd_toEndOf="@id/edt_search"
-        android:layout_marginTop="@dimen/define_dimen_24"
-        android:text="@string/view_all"
-        android:textSize="16sp"/>
-
-    <!-- THANH LỌC (Sort) - RecyclerView ngang: Sở thích | Chi phí | Thời gian -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/select"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-        app:layout_constraintTop_toBottomOf="@+id/popular"
-        app:layout_constraintStart_toStartOf="parent"
-        android:layout_marginTop="@dimen/define_dimen_20"
-        android:layout_margin="@dimen/define_dimen_10">
-    </androidx.recyclerview.widget.RecyclerView>
-
-    <!-- DANH SÁCH HOẠT ĐỘNG (Hobby) - RecyclerView ngang: Card ảnh lớn -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/activity"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-        app:layout_constraintTop_toBottomOf="@+id/select"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-
-        android:layout_marginTop="@dimen/define_dimen_10"
-        android:layout_margin="@dimen/define_dimen_10">
-    </androidx.recyclerview.widget.RecyclerView>
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>
