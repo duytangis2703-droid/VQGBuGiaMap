@@ -7,6 +7,7 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
 
+import com.example.maptest.learningFragment;
 import com.example.vqgbugiamap.databinding.ActivityMainBinding;
 import com.example.vqgbugiamap.home.homeFragment;
 import com.example.vqgbugiamap.know.knowFragment;
@@ -46,11 +47,11 @@ public class MainActivity extends AppCompatActivity {
                 // Tab "Gợi ý" → hiển thị trang gợi ý lịch trình tham quan
                 replaceFragment(new suggestFragment());
 
-            } else if (id == R.id.learning) {
+            } else if (id == R.id.know) {
                 // Tab "Kiến thức" → hiển thị trang kiến thức động vật
                 replaceFragment(new knowFragment());
             }
-            else if (id == R.id.know) {
+            else if (id == R.id.learning) {
                 // Tab "Học hỏi" → hiển thị trang học hỏi
                 replaceFragment(new learningFragment());
             }

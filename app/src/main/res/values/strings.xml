@@ -8,9 +8,11 @@
     <string name="slogan"> Explore nature, our green home !</string>  <!-- Slogan ứng dụng -->
 
     <!-- === Trang Khám Phá (Home) === -->
-    <string name="hint_searching"> Searching </string>    <!-- Gợi ý trong ô tìm kiếm -->
+    <string name="hint_searching"> Searching </string> <!-- Gợi ý trong ô tìm kiếm -->
+    <string name="search_act">Tìm kiếm</string>
     <string name="poplar">Popular activities</string>     <!-- Tiêu đề: Hoạt động phổ biến -->
-    <string name="view_all">View all</string>             <!-- Nút: Xem tất cả -->
+    <string name="view_all">View all</string>
+    <!-- Nút: Xem tất cả -->
     <string name="interesrts">Sở thích</string>           <!-- Bộ lọc: Sở thích -->
     <string name="time_avaliability">Thời gian</string>   <!-- Bộ lọc: Thời gian -->
     <string name="budget">Chi phí</string>                <!-- Bộ lọc: Chi phí -->

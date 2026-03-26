@@ -8,7 +8,6 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    android:layout_marginTop="@dimen/define_dimen_20"
     android:layout_marginEnd="@dimen/define_dimen_6"
     app:cardPreventCornerOverlap="false">
 
@@ -19,8 +18,8 @@
         <!-- Ảnh hoạt động: kích thước lớn, bo tròn góc, crop giữa -->
         <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/act1"
-            android:layout_width="250dp"
-            android:layout_height="450dp"
+            android:layout_width="230dp"
+            android:layout_height="400dp"
             android:scaleType="centerCrop"
             android:src="@drawable/act_caycodon"
             app:shapeAppearanceOverlay="@style/RoundedImageView1"

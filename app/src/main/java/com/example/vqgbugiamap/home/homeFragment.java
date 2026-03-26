@@ -100,4 +100,6 @@ public class homeFragment extends Fragment {
         list.add(new home_hobby_item(R.drawable.act_treking, "Treking rừng già", getString(R.string.location)));
         return list;
     }
+
+
 }
