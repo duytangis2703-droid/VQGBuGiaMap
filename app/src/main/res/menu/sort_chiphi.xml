@@ -1,0 +1,9 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/opt_500k" android:title="500.000 VNĐ" />
+    <item android:id="@+id/opt_700k" android:title="700.000 VNĐ"/>
+    <item android:id="@+id/opt_900k" android:title="900.000 VNĐ" />
+    <item android:id="@+id/opt_1000k" android:title="1.000.000 VNĐ"/>
+    <item android:id="@+id/opt_1500k" android:title="1.500.000 VNĐ"/>
+    <item android:id="@+id/opt_2000k" android:title="2.000.000 VNĐ"/>
+
+</menu>

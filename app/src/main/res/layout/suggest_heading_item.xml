@@ -7,7 +7,9 @@
     android:layout_height="wrap_content"
     xmlns:tools="http://schemas.android.com/tools"
     tools:context=".suggest.suggestFragment"
-    android:layout_marginBottom="16dp">
+    android:layout_marginBottom="16dp"
+    android:focusable="false"
+    android:clickable="false">
 
     <!-- Tiêu đề section: gradient xanh, text trắng, icon play -->
     <!-- Ví dụ: "Treking suối Đắk-Ka và Cây Cô đơn" -->
@@ -17,14 +19,11 @@
         android:layout_height="wrap_content"
         android:background="@drawable/bg_suggest_label"
         android:text="@string/sug_1"
-        android:textSize="@dimen/text_size_L"
+        android:textSize="@dimen/text_size_XL"
         android:textStyle="bold"
-        android:textColor="@color/text_on_green"
+        android:textColor="@color/white"
         android:drawableEnd="@android:drawable/ic_media_play"
         android:drawableTint="@color/white"
-        android:elevation="4dp"
-        android:layout_marginStart="4dp"
-        android:layout_marginEnd="4dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />

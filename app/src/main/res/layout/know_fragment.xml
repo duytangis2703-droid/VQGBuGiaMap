@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Trang Kiến Thức - Dùng LinearLayout đơn giản để tránh lỗi ConstraintLayout -->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
@@ -10,68 +9,86 @@
     tools:context=".know.knowFragment"
     android:background="@color/soft_bg">
 
-    <!-- === HÀNG TAB: Động vật | Thực vật | Quy định === -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:padding="8dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
         android:gravity="center">
 
-        <!-- Tab Động vật -->
-        <TextView
+        <Button
             android:id="@+id/but_dv"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="40dp"
             android:layout_weight="1"
-            android:background="@drawable/bg_suggest_label"
+            android:background="@drawable/bg_chip_outline"
+            app:backgroundTint="@null"
             android:text="@string/know_dv"
-            android:textSize="@dimen/text_size_L"
-            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textColor="#000000"
             android:textStyle="bold"
-            android:gravity="center"
-            android:layout_margin="4dp"
-            android:elevation="2dp" />
+            android:textAllCaps="false"
+            android:layout_marginEnd="8dp" />
 
-        <!-- Tab Thực vật -->
-        <TextView
+        <Button
             android:id="@+id/but_tv"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="40dp"
             android:layout_weight="1"
-            android:background="@drawable/bg_suggest_label"
+            android:background="@drawable/bg_chip_outline"
+            app:backgroundTint="@null"
             android:text="@string/know_tv"
-            android:textSize="@dimen/text_size_L"
-            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textColor="#000000"
             android:textStyle="bold"
-            android:gravity="center"
-            android:layout_margin="4dp"
-            android:elevation="2dp" />
+            android:textAllCaps="false"
+            android:layout_marginEnd="8dp" />
 
-        <!-- Tab Quy định -->
-        <TextView
+        <Button
             android:id="@+id/but_qd"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="40dp"
             android:layout_weight="1"
-            android:background="@drawable/bg_suggest_label"
+            android:background="@drawable/bg_chip_outline"
+            app:backgroundTint="@null"
             android:text="@string/know_qd"
-            android:textSize="@dimen/text_size_L"
-            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textColor="#000000"
             android:textStyle="bold"
-            android:gravity="center"
-            android:layout_margin="4dp"
-            android:elevation="2dp" />
-
+            android:textAllCaps="false" />
     </LinearLayout>
 
-    <!-- === DANH SÁCH CHÍNH: Hiển thị các nhóm động vật === -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/dv_item"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:padding="8dp"
-        android:clipToPadding="false" />
+        android:layout_height="match_parent"
+        android:orientation="vertical">
 
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/dv_item"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:clipToPadding="false" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/thucvat_item"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:clipToPadding="false"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/layout_quydinh_root"
+            layout="@layout/know_quydinh_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+    </LinearLayout>
 </LinearLayout>

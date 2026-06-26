@@ -6,8 +6,8 @@
     android:shape="rectangle">
     <!-- Gradient xanh rừng: đậm bên trái, sáng bên phải -->
     <gradient
-        android:startColor="#2E7D32"
-        android:endColor="#4CAF50"
+        android:startColor="@color/green"
+        android:endColor="@color/green"
         android:angle="0" />
     <!-- Bo tròn 4 góc -->
     <corners android:radius="12dp" />

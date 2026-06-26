@@ -28,12 +28,12 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="14dp"
-            android:layout_marginEnd="20dp"
-            android:text="@string/user"
+            android:text="Chào bạn, đã đến Mập"
             android:textColor="@color/black"
             android:textSize="20sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
             app:layout_constraintStart_toEndOf="@+id/img_wave"
             app:layout_constraintTop_toTopOf="@+id/img_wave" />
 
@@ -42,36 +42,31 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:text="@string/slogan"
-            android:textSize="14sp"
             app:layout_constraintEnd_toEndOf="@+id/ten_user"
             app:layout_constraintStart_toStartOf="@+id/ten_user"
             app:layout_constraintTop_toBottomOf="@+id/ten_user" />
 
         <androidx.constraintlayout.widget.ConstraintLayout
-            android:id="@+id/edt_search"
+            android:id="@+id/layout_search_box"
             android:layout_width="0dp"
             android:layout_height="54dp"
             android:layout_marginTop="20dp"
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
+            android:layout_marginHorizontal="20dp"
             android:background="@drawable/bg_search"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/img_wave">
+            app:layout_constraintTop_toBottomOf="@+id/slogan">
 
             <EditText
-                android:id="@+id/edt_search1"
+                android:id="@+id/action_search"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:background="@android:color/transparent"
-                android:hint="@string/hint_searching"
-                android:inputType="text"
+                android:hint="Bạn muốn đi đâu......"
                 android:paddingStart="16dp"
-                android:paddingEnd="10dp"
-                app:layout_constraintBottom_toBottomOf="parent"
+                android:inputType="text"
                 app:layout_constraintEnd_toStartOf="@+id/btn_filter"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                app:layout_constraintStart_toStartOf="parent" />
 
             <ImageView
                 android:id="@+id/btn_filter"
@@ -82,7 +77,6 @@
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
-
         </androidx.constraintlayout.widget.ConstraintLayout>
 
         <TextView
@@ -90,37 +84,23 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="@string/poplar"
+            android:text="MONG MUỐN CỦA BẠN"
             android:textSize="20sp"
             android:textStyle="bold"
-            app:layout_constraintStart_toStartOf="@+id/edt_search"
-            app:layout_constraintTop_toBottomOf="@id/edt_search" />
-
-        <TextView
-            android:id="@+id/tv_view_all"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/view_all"
-            android:textSize="16sp"
-            android:textColor="#4CAF50"
-            app:layout_constraintBottom_toBottomOf="@+id/popular"
-            app:layout_constraintEnd_toEndOf="@+id/edt_search"
-            app:layout_constraintTop_toTopOf="@+id/popular" />
+            app:layout_constraintStart_toStartOf="@+id/layout_search_box"
+            app:layout_constraintTop_toBottomOf="@id/layout_search_box" />
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/select"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="12dp"
             android:orientation="horizontal"
-            android:clipToPadding="false"
-            android:paddingStart="20dp"
-            android:paddingEnd="20dp"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/popular"
-            tools:listitem="@layout/item_filter" />
+            tools:listitem="@layout/home_item_sort" />
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/activity"
@@ -128,14 +108,11 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:orientation="horizontal"
-            android:clipToPadding="false"
-            android:paddingStart="20dp"
-            android:paddingEnd="20dp"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/select"
-            tools:listitem="@layout/item_activity" />
+            tools:listitem="@layout/home_item_hobby" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 </androidx.core.widget.NestedScrollView>

@@ -12,62 +12,56 @@ import com.example.vqgbugiamap.R;
 
 import java.util.List;
 
-/**
- * Adapter cho thanh lọc (Sort) trên trang Khám Phá
- * Hiển thị các nút lọc ngang: Sở thích, Chi phí, Thời gian
- * Mỗi item là 1 nút lọc có viền bo tròn (bg_search)
- */
 public class sort_Adapter extends RecyclerView.Adapter<sort_Adapter.SortViewHolder> {
 
-    // Danh sách các tiêu chí lọc
-    private final List<sort_item> mListSort;
+    private List<sort_item> mListSort;
+    private OnSortItemClickListener listener;
 
-    /**
-     * Constructor - Nhận danh sách tiêu chí lọc
-     * @param mListSort Danh sách sort_item cần hiển thị
-     */
-    public sort_Adapter(List<sort_item> mListSort) {
+    // Interface để Fragment lắng nghe sự kiện click
+    public interface OnSortItemClickListener {
+        void onSortClick(View view, sort_item item);
+    }
+
+    // Constructor cập nhật để nhận listener
+    public sort_Adapter(List<sort_item> mListSort, OnSortItemClickListener listener) {
         this.mListSort = mListSort;
+        this.listener = listener;
     }
 
     @NonNull
     @Override
     public SortViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        // Inflate layout 1 nút lọc từ home_item_sort.xml
         View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.home_item_sort, parent, false);
         return new SortViewHolder(view);
     }
 
     @Override
     public void onBindViewHolder(@NonNull SortViewHolder holder, int position) {
-        // Lấy tiêu chí lọc tại vị trí hiện tại
-        sort_item ListSort = mListSort.get(position);
-        if (ListSort == null) {
-            return; // Bỏ qua nếu null
-        }
+        sort_item item = mListSort.get(position);
+        if (item == null) return;
 
-        // Gán tên tiêu chí lọc vào TextView
-        holder.tvSort.setText(ListSort.getName());
+        holder.tvSortName.setText(item.getTitle());
+
+        // Bắt sự kiện click vào toàn bộ item
+        holder.itemView.setOnClickListener(v -> {
+            if (listener != null) {
+                listener.onSortClick(v, item);
+            }
+        });
     }
 
     @Override
     public int getItemCount() {
-        // Trả về số lượng tiêu chí, kiểm tra null tránh crash
-        if (mListSort != null) {
-            return mListSort.size();
-        }
-        return 0;
+        return mListSort != null ? mListSort.size() : 0;
     }
 
-    /**
-     * ViewHolder - Giữ tham chiếu đến TextView hiển thị tên tiêu chí lọc
-     */
-    public class SortViewHolder extends RecyclerView.ViewHolder {
-        private TextView tvSort;  // Text hiển thị tên tiêu chí (ví dụ: "Sở thích")
+    public static class SortViewHolder extends RecyclerView.ViewHolder {
+        private TextView tvSortName;
 
         public SortViewHolder(@NonNull View itemView) {
             super(itemView);
-            tvSort = itemView.findViewById(R.id.view_sort);
+            // Kiểm tra ID này phải khớp với TextView trong file home_item_sort.xml
+            tvSortName = itemView.findViewById(R.id.view_sort);
         }
     }
 }

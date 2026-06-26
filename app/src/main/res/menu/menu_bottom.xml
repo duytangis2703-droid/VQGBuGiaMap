@@ -15,13 +15,14 @@
         android:id="@+id/home"
         android:title="@string/secl_suggest"/>
 
-    <!-- Tab 3: Kiến thức - Trang tra cứu động vật, thực vật, quy định -->
+    <!-- Tab 4: Kiến thức - Trang bản đồ -->
     <item
         android:icon="@drawable/ic_knowleadge"
         android:id="@+id/learning"
         android:title="@string/secl_knowleadge"/>
 
-    <!-- Tab 4: Học hỏi - Trang học hỏi thêm về VQG -->
+
+    <!-- Tab 3: Học hỏi - Trang tra cứu động vật, thực vật, quy định -->
     <item
         android:icon="@drawable/ic_biettruoc"
         android:id="@+id/know"

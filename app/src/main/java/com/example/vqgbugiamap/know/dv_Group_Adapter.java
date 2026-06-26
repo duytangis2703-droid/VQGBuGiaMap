@@ -41,7 +41,7 @@ public class dv_Group_Adapter extends RecyclerView.Adapter<dv_Group_Adapter.View
     public dv_Group_Adapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
         // Inflate layout 1 nhóm ĐV từ know_item_dv_layout.xml
         // Dùng parent.getContext() và parent để layout params được tính đúng
-        View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.know_item_dv_layout, parent, false);
+        View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.know_group_dv_layout, parent, false);
         return new dv_Group_Adapter.ViewHolder(view);
     }
 

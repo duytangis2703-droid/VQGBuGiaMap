@@ -1,28 +1,45 @@
 package com.example.vqgbugiamap.suggest;
 
+import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Model đại diện cho 1 SECTION gợi ý (tiêu đề + danh sách ảnh)
- * Ví dụ: "Treking suối Đắk-Ka và Cây Cô đơn" + 5 ảnh minh họa
- */
 public class suggest_head_item {
-    private String suggestId;              // Tiêu đề section (ví dụ: "Treking suối Đắk-Ka...")
-    List<suggest_alb_item> AlbList;        // Danh sách ảnh album trong section
+    private String suggestId;              // Tên tuyến đường
+    private List<suggest_alb_item> albList; // Danh sách ảnh album
 
-    /**
-     * Constructor - Khởi tạo 1 section gợi ý
-     * @param suggestId Tiêu đề section
-     * @param AlbList   Danh sách ảnh album
-     */
-    public suggest_head_item(String suggestId, List<suggest_alb_item> AlbList) {
-        this.suggestId = suggestId;
-        this.AlbList = AlbList;
+    // 1. Constructor không tham số (Dùng cho Firebase/Gson nếu cần)
+    public suggest_head_item() {
+        this.albList = new ArrayList<>();
     }
 
-    /** Getter - Lấy tiêu đề section */
-    String SuggestId() { return suggestId; }
+    // 2. Constructor có tham số (Dùng để nạp dữ liệu từ DB vào Fragment)
+    public suggest_head_item(String suggestId, List<suggest_alb_item> albList) {
+        this.suggestId = suggestId;
+        this.albList = albList;
+    }
 
-    /** Getter - Lấy danh sách ảnh album */
-    List<suggest_alb_item> AlbList() { return AlbList; }
+    /**
+     * PHƯƠNG THỨC QUAN TRỌNG: Trả về tên tuyến để hiển thị lên khung xanh.
+     * Tên hàm phải khớp 100% với item.SuggestId() trong Fragment/Adapter.
+     */
+    public String SuggestId() {
+        return (suggestId != null) ? suggestId : "";
+    }
+
+    /**
+     * PHƯƠNG THỨC LẤY ALBUM: Trả về danh sách ảnh.
+     * Khớp với item.AlbList() trong Adapter.
+     */
+    public List<suggest_alb_item> AlbList() {
+        return albList;
+    }
+
+    // --- Các Getter/Setter bổ sung nếu cần ---
+    public void setSuggestId(String suggestId) {
+        this.suggestId = suggestId;
+    }
+
+    public void setAlbList(List<suggest_alb_item> albList) {
+        this.albList = albList;
+    }
 }

@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/opt_trekking" android:title="Trekking" />
+    <item android:id="@+id/opt_camping" android:title="Cắm trại" />
+    <item android:id="@+id/opt_checkin" android:title="Check-in" />
+    <item android:id="@+id/opt_tamsuoi" android:title="Tắm suối" />
+    <item android:id="@+id/opt_jeepline" android:title="Jeep line" />
+    <item android:id="@+id/opt_lichsu" android:title="Di tích lịch sử" />
+    <item android:id="@+id/opt_thucvat" android:title="Thực vật đa dạng" />
+    <item android:id="@+id/opt_nghiencuu" android:title="Nghiên cứu" />
+</menu>

@@ -1,0 +1,9 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:id="@+id/opt_12h" android:title="1 Ngày" />
+<item android:id="@+id/opt_24h" android:title="1 ngày 1 đêm" />
+<item android:id="@+id/opt_36h" android:title="2 ngày 1 đêm" />
+<item android:id="@+id/opt_48h" android:title="2 ngày 2 đêm" />
+<item android:id="@+id/opt_60h" android:title="3 ngày 2 đêm" />
+<item android:id="@+id/opt_72h" android:title="3 ngày 3 đêm" />
+
+</menu>

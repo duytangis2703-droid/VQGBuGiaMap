@@ -1,17 +1,21 @@
 package com.example.vqgbugiamap;
 
 import android.os.Bundle;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
+import androidx.lifecycle.ViewModelProvider;
 
-import com.example.maptest.learningFragment;
+import com.example.vqgbugiamap.download.ProfileFragment;
+import com.example.vqgbugiamap.learning.learningFragment;
 import com.example.vqgbugiamap.databinding.ActivityMainBinding;
 import com.example.vqgbugiamap.home.homeFragment;
 import com.example.vqgbugiamap.know.knowFragment;
 import com.example.vqgbugiamap.suggest.suggestFragment;
+import com.example.vqgbugiamap.Connection.FilterViewModel;
 
 /**
  * Activity chính của ứng dụng VQG Bù Gia Mập
@@ -35,29 +39,40 @@ public class MainActivity extends AppCompatActivity {
         replaceFragment(new homeFragment());
 
         // Lắng nghe sự kiện khi người dùng bấm vào các tab trong Bottom Navigation
+        // 1. Hàm chuyển Tab (Giữ nguyên logic của bạn nhưng tối ưu lại switch-case cho gọn)
         binding.bottomNavigationView.setOnItemSelectedListener(item -> {
-
             int id = item.getItemId();
 
             if (id == R.id.explore) {
-                // Tab "Khám phá" → hiển thị trang chính với hoạt động phổ biến
                 replaceFragment(new homeFragment());
-
             } else if (id == R.id.home) {
-                // Tab "Gợi ý" → hiển thị trang gợi ý lịch trình tham quan
                 replaceFragment(new suggestFragment());
-
             } else if (id == R.id.know) {
-                // Tab "Kiến thức" → hiển thị trang kiến thức động vật
                 replaceFragment(new knowFragment());
-            }
-            else if (id == R.id.learning) {
-                // Tab "Học hỏi" → hiển thị trang học hỏi
+            } else if (id == R.id.learning) {
                 replaceFragment(new learningFragment());
+            } else if (id == R.id.download) {
+            replaceFragment(new ProfileFragment());
             }
-
             return true;
+        });
 
+// 2. THÊM MỚI: Tín hiệu Reset khi nhấn 2 lần liên tục (Reselect)
+        binding.bottomNavigationView.setOnItemReselectedListener(item -> {
+            int id = item.getItemId();
+
+            // Chỉ Reset khi người dùng đang ở tab Khám phá hoặc Gợi ý
+            if (id == R.id.explore || id == R.id.home) {
+
+                // Kết nối tới ViewModel dùng chung
+                FilterViewModel filterViewModel = new ViewModelProvider(this).get(FilterViewModel.class);
+
+                // Bắn tín hiệu Reset: Gửi 3 chuỗi rỗng
+                filterViewModel.setFilters("", "", "");
+
+                // Thông báo cho người dùng
+                Toast.makeText(this, "Đã khôi phục danh sách ban đầu", Toast.LENGTH_SHORT).show();
+            }
         });
     }
 

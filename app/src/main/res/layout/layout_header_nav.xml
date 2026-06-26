@@ -8,7 +8,6 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="90dp"
-    android:background="@drawable/bg_header_gradient"
     android:paddingHorizontal="@dimen/define_dimen_30"
     android:paddingTop="16dp"
     android:paddingBottom="8dp"
@@ -19,35 +18,47 @@
         android:id="@+id/heading"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/app_name"
+        android:text="VƯỜN QUỐC GIA BÙ GIA MẬP"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+
+        android:textSize="20sp"
+        android:layout_marginTop="@dimen/define_dimen_8"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/sologan_vqg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CÙNG BƯỚC CHÂN BẠN TÌM VỀ MIỀN XANH HUYỀN BÍ"
         android:textStyle="bold"
         android:textColor="@color/white"
-        android:textSize="@dimen/text_size_XXL"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
+        android:textSize="@dimen/text_size_M"
+        android:layout_marginTop="@dimen/define_dimen_4"
+        app:layout_constraintTop_toBottomOf="@id/heading"
+        android:layout_marginStart="@dimen/define_dimen_28"
+        android:background="@color/green"
+        app:layout_constraintStart_toStartOf="parent"/>
 
     <!-- Icon vẫy tay bên cạnh tên app -->
     <ImageView
         android:id="@+id/ic_wave"
         android:layout_width="36dp"
         android:layout_height="36dp"
-        android:src="@drawable/ic_wave"
-        app:tint="@color/white"
-        app:layout_constraintBottom_toBottomOf="@+id/heading"
+        android:src="@drawable/wave_ic"
         app:layout_constraintStart_toEndOf="@+id/heading"
-        app:layout_constraintTop_toTopOf="@+id/heading"
         android:layout_marginStart="4dp" />
 
     <!-- Avatar người dùng (CircleImageView - ảnh tròn có viền trắng) -->
-    <de.hdodenhof.circleimageview.CircleImageView
-        android:layout_width="@dimen/define_dimen_50"
-        android:layout_height="@dimen/define_dimen_50"
-        android:src="@drawable/user"
-        app:civ_border_width="2dp"
-        app:civ_border_color="@color/white"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+<!--    <de.hdodenhof.circleimageview.CircleImageView-->
+<!--        android:layout_width="@dimen/define_dimen_50"-->
+<!--        android:layout_height="@dimen/define_dimen_50"-->
+<!--        android:src="@drawable/user"-->
+<!--        app:civ_border_width="2dp"-->
+<!--        app:civ_border_color="@color/white"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent" />-->
 
 </androidx.constraintlayout.widget.ConstraintLayout>

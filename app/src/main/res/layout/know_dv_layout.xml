@@ -1,162 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Layout cho MỘT THẺ ĐỘNG VẬT (1 loài) -->
-<!-- Gồm: Ảnh động vật bên trái + Thông tin chi tiết bên phải -->
-<!-- Được sử dụng bên trong RecyclerView con của know_item_dv_layout -->
 <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     app:cardCornerRadius="16dp"
     app:cardElevation="4dp"
-    app:cardBackgroundColor="@color/white"
-    android:layout_marginBottom="10dp"
-    android:layout_marginHorizontal="4dp">
+    android:layout_marginBottom="4dp"
+    android:layout_marginHorizontal="2dp">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="8dp">
+        android:layout_height="wrap_content">
 
-        <!-- === ẢNH ĐỘNG VẬT (bên trái) === -->
-        <!-- Hiển thị ảnh minh họa loài, bo tròn góc, crop giữa -->
         <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/dv_view1"
-            android:layout_width="120dp"
-            android:layout_height="130dp"
-            app:shapeAppearanceOverlay="@style/RoundedImageView1"
-            android:src="@drawable/dv_culinho"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
             android:scaleType="centerCrop"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent" />
+            android:src="@drawable/dv_culinho"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/RoundedImageView1" />
 
-        <!-- === THÔNG TIN CHI TIẾT (bên phải ảnh) === -->
-        <!-- Chứa 5 cặp nhãn-giá trị: Tên, Đặc điểm, Thức ăn, Vai trò, Sinh sản -->
         <LinearLayout
+            android:id="@+id/textContainer"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_margin="4dp"
+            android:background="@drawable/bg_activities"
             android:orientation="vertical"
-            android:layout_marginStart="12dp"
-            app:layout_constraintStart_toEndOf="@id/dv_view1"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="@id/dv_view1">
+            android:padding="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/dv_view1"
+            app:layout_constraintEnd_toEndOf="@id/dv_view1"
+            app:layout_constraintStart_toStartOf="@id/dv_view1">
 
-            <!-- Tên loài: ví dụ "Tên: Culi Nhỏ" -->
-            <LinearLayout
+            <TextView
+                android:id="@+id/view_Dvgroup"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="2dp">
-                <TextView
-                    android:id="@+id/dv_name"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/learning_dv_name"
-                    android:textStyle="bold"
-                    android:textColor="@color/forest_green"
-                    android:textSize="13sp" />
-                <TextView
-                    android:id="@+id/dv_name_text"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:layout_marginStart="4dp"
-                    android:textSize="13sp" />
-            </LinearLayout>
+                android:text="Nhóm IB"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
 
-            <!-- Đặc điểm nhận dạng: ví dụ "Đặc điểm: Mắt to tròn" -->
-            <LinearLayout
+            <TextView
+                android:id="@+id/tv_dvName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cu li nhỏ"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp" />
+
+            <TextView
+                android:id="@+id/tv_DV"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="2dp">
-                <TextView
-                    android:id="@+id/dv_features"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/learning_dv_feature"
-                    android:textStyle="bold"
-                    android:textColor="@color/forest_green"
-                    android:textSize="12sp" />
-                <TextView
-                    android:id="@+id/dv_feature_text"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:layout_marginStart="4dp"
-                    android:textSize="12sp" />
-            </LinearLayout>
-
-            <!-- Thức ăn: ví dụ "Thức ăn: Côn trùng, Trái cây" -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="2dp">
-                <TextView
-                    android:id="@+id/dv_feeding"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/learning_dv_feeding"
-                    android:textStyle="bold"
-                    android:textColor="@color/forest_green"
-                    android:textSize="12sp" />
-                <TextView
-                    android:id="@+id/dv_feeding_text"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:layout_marginStart="4dp"
-                    android:textSize="12sp" />
-            </LinearLayout>
-
-            <!-- Vai trò trong hệ sinh thái: ví dụ "Vai trò: Phát tán hạt giống" -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="2dp">
-                <TextView
-                    android:id="@+id/dv_role"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/learning_dv_role"
-                    android:textStyle="bold"
-                    android:textColor="@color/forest_green"
-                    android:textSize="12sp" />
-                <TextView
-                    android:id="@+id/dv_role_text"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:layout_marginStart="4dp"
-                    android:textSize="12sp" />
-            </LinearLayout>
-
-            <!-- Sinh sản: ví dụ "Sinh sản: Đẻ 1 đến 2 con" -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal">
-                <TextView
-                    android:id="@+id/dv_bonding"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/learning_dv_borning"
-                    android:textStyle="bold"
-                    android:textColor="@color/forest_green"
-                    android:textSize="12sp" />
-                <TextView
-                    android:id="@+id/dv_bonding_text"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:layout_marginStart="4dp"
-                    android:textSize="12sp" />
-            </LinearLayout>
-
+                android:layout_marginTop="4dp"
+                android:text="Mô tả bảo tồn sẽ hiện ở đây..."
+                android:textColor="#D3D3D3"
+                android:textSize="12sp"
+                android:lineSpacingExtra="2dp"
+                android:ellipsize="end"
+                android:maxLines="4" />
         </LinearLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
-
 </androidx.cardview.widget.CardView>
